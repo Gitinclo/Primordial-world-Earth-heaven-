@@ -1,0 +1,6 @@
+{
+  "name": "Voxel Realms — 1,000,000 km Walkable Planet",
+  "description": "Explore a 1,000,000 km Earth-like spherical 3D planet from orbit to walkable surface with double-precision floating-origin math, adaptive quadtree LOD, Rayleigh atmosphere, and real-time greedy-meshed voxel castle building.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
